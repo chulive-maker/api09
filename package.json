@@ -1,0 +1,31 @@
+{
+  "name": "ai-ensemble-taixiu",
+  "version": "1.0.0",
+  "description": "Hệ thống AI Ensemble với 35+ thuật toán dự đoán Tài Xỉu",
+  "main": "api09.js",
+  "scripts": {
+    "start": "node api09.js",
+    "dev": "nodemon api09.js"
+  },
+  "keywords": [
+    "ai",
+    "ensemble",
+    "taixiu",
+    "machine-learning",
+    "neural-network",
+    "prediction"
+  ],
+  "author": "@NguyenTung1920",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.14.2",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
